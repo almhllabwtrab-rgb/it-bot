@@ -6,7 +6,7 @@ import fs from 'node:fs';
 import http from 'node:http';
 
 const TOKEN = process.env.TELEGRAM_BOT_TOKEN || '9071549744:AAEkqQHDbJXoUIoRtvDmx5kojnze2zCaJZo';
-const ADMIN_IDS = ['5748925491', '7197527939']; // قائمة أرقام المشرفين
+const ADMIN_IDS = ['5748925491', '7197527939','7523223592']; // قائمة أرقام المشرفين
 
 const DATA_FILE = './submissions-backup.json';
 const SLA_MINUTES = 15;
